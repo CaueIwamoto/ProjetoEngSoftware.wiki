@@ -34,4 +34,5 @@
 * **RN5:** Somente prestadores cadastrados e verificados poderão atender chamados.
 
 # Diagrama
-<img width="758" height="921" alt="Diagrama sem nome drawio_atualizado" src="https://github.com/user-attachments/assets/69538d07-5e06-4a67-9b31-3a17163bd5aa" />
+<img width="671" height="623" alt="Captura de tela 2025-09-12 220506" src="https://github.com/user-attachments/assets/61103aee-60d4-4b5d-a16d-4e7f034af482" />
+
